@@ -1,0 +1,53 @@
+{
+  "kind": "update",
+  "product": "ALIEF_SCANTPRO",
+  "version": "1.11.0",
+  "date": "2026-12-08",
+  "file": "ALIEF_SCANTPRO_Setup_1.11.0.exe",
+  "size": 100771719,
+  "sha256": "6bc6d5cdf798acc8d89b86c9b981e85a78732d3fc230ba9a37862ac0a2350dbb",
+  "notes": [
+    "New: third rule set - CCS Rules for Classification of Sea-going Steel Ships 2025, PART TWO (steel ships Ch 2, barges and pontoons Ch 12, restricted service PART TEN Ch 2)",
+    "New: CCS for the scantling, deck load capacity, midship section and container cell guide calculations and their reports",
+    "New: Transverse Strength Calculation - page and report (transverse ring, CCS Pt 2 Ch 12 Appendix or BKI Sec 10 A.2)",
+    "New: bending moment / shear / axial force / deflection diagrams, support reactions and optimisation of the transverse ring",
+    "New: example projects BARGE_250FT_CCS_Pontoon_Barge and GC_88M_CCS_General_Cargo",
+    "Licence, projects and profile catalogue are kept"
+  ],
+  "min_version": "",
+  "url": "",
+  "issuer": "PT. Alief Energy Utama",
+  "parts": [
+    {
+      "file": "ALIEF_SCANTPRO_Setup_1.11.0.exe.part00",
+      "size": 20971520,
+      "sha256": "17b02defe79885457345b15ae1f300da5f9403514e3f580c24aaf4f7cb1d923a",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.11.0.exe.part00"
+    },
+    {
+      "file": "ALIEF_SCANTPRO_Setup_1.11.0.exe.part01",
+      "size": 20971520,
+      "sha256": "ad3e476e3fe1ee84804cf2d3186f400dcaab769926e17366fa2f0d0c07e40678",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.11.0.exe.part01"
+    },
+    {
+      "file": "ALIEF_SCANTPRO_Setup_1.11.0.exe.part02",
+      "size": 20971520,
+      "sha256": "db5699f7f1b01b8b756a1be814363b21555677c35c291070b09c9d6940c17c01",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.11.0.exe.part02"
+    },
+    {
+      "file": "ALIEF_SCANTPRO_Setup_1.11.0.exe.part03",
+      "size": 20971520,
+      "sha256": "61d1ff24233bacceef6a5ce35256d112ed0314ddca6b7eedd01b0af02e41dd02",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.11.0.exe.part03"
+    },
+    {
+      "file": "ALIEF_SCANTPRO_Setup_1.11.0.exe.part04",
+      "size": 16885639,
+      "sha256": "78ab05e7a1f8cc8992a9fd78bea715898db1967930397474b29f9d29cdb7a5f8",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.11.0.exe.part04"
+    }
+  ],
+  "signature": "Wl/0NqqtK2+H6G8AED/nD9Ipsq1aJgpqTGdrTv3dzXKA2ZE5wU22vleY5Xv9pAmyaGa6njMMV+de9BBWO9v0AQ=="
+}
