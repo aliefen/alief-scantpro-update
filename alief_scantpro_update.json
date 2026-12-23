@@ -1,32 +1,52 @@
 {
   "kind": "update",
   "product": "ALIEF_SCANTPRO",
-  "version": "1.12.1",
+  "version": "1.12.0",
   "date": "2026-12-23",
-  "file": "ALIEF_SCANTPRO_Setup_1.12.1.exe",
-  "size": 34945057,
-  "sha256": "14c9d648a65c516105a8cb55c52248c0fad568c9a122ebd07330c9c00592756b",
+  "file": "ALIEF_SCANTPRO_Setup_1.12.0.exe",
+  "size": 103104441,
+  "sha256": "64bfe8ac0868bd60c60971b9933f00992fc7d06cbef0094a7121aa8ec38a29c2",
   "notes": [
-    "Fixed: automatic update - the download did not start in versions 1.10.0 to 1.12.0 (install 1.12.1 once by hand)",
-    "New: update panel in the top bar with progress; updates are downloaded and installed automatically",
-    "New: the open project is opened again after the update"
+    "New: fourth rule set - ABS Rules for Marine Vessels (July 2026) and Steel Barges (January 2026)",
+    "New: Tank Scantling & Structure - fuel oil, lubricating oil, ballast, fresh water, cargo and other tanks for BKI, RINA, CCS and ABS, with report",
+    "New: Drawing Strength Check - upload of a midship / structural drawing (DXF / PDF), check with BKI, RINA, CCS or ABS, marked drawing, proposal and report",
+    "New: example projects BARGE_250FT_ABS_Deck_Cargo_Barge, GC_88M_ABS_General_Cargo_Tanks, TANKER_101M_BKI_Cargo_Tanks_Drawing",
+    "Licence, projects and profile catalogue are kept"
   ],
   "min_version": "",
   "url": "",
   "issuer": "PT. Alief Energy Utama",
   "parts": [
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.12.1.exe.part00",
+      "file": "ALIEF_SCANTPRO_Setup_1.12.0.exe.part00",
       "size": 20971520,
-      "sha256": "0598b17c6c7c3d1b9ff1139e287fcebf78286e3cadb70cb1614544661c05f25d",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.1.exe.part00"
+      "sha256": "5fe10095f35ae681f8236ce40da6274255370b01c6048b6d24b9a937abd0584d",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.0.exe.part00"
     },
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.12.1.exe.part01",
-      "size": 13973537,
-      "sha256": "ec54d0f2117fda10a1c7f45f17892e5ce6c13e51d1b8b1b75db4802ead908f4c",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.1.exe.part01"
+      "file": "ALIEF_SCANTPRO_Setup_1.12.0.exe.part01",
+      "size": 20971520,
+      "sha256": "2336ef0941dd5acce137538a7237fbe2d9a44bea619ceadf65203161f7e75465",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.0.exe.part01"
+    },
+    {
+      "file": "ALIEF_SCANTPRO_Setup_1.12.0.exe.part02",
+      "size": 20971520,
+      "sha256": "7d644eb928bf83cafaa0c53473a8cb3d820c6fa18e476c0e0b9a841da26241d9",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.0.exe.part02"
+    },
+    {
+      "file": "ALIEF_SCANTPRO_Setup_1.12.0.exe.part03",
+      "size": 20971520,
+      "sha256": "00d8d44b028ae8002f1fb3c9d5c453f4c07794ea06fc4327e380f8bfce87347b",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.0.exe.part03"
+    },
+    {
+      "file": "ALIEF_SCANTPRO_Setup_1.12.0.exe.part04",
+      "size": 19218361,
+      "sha256": "1049376fbbd73dd759629a6fde8f83588c65d523bc14e72265c89195e42f7dca",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.0.exe.part04"
     }
   ],
-  "signature": "n0EgOKHEyH8yMOU8ZuTlSbciWQU0uaB3wj8aPZMYjTUoxhl/8b8MwKklY6n3uRmJO9NTv7apSZbG6hVg5AcRAA=="
+  "signature": "jbxgv26gLRi3mCEWbAGkvSahS6xE3BC+0d8yHeMbJsyhdefBvyGrNmf7UMVnCxAVdyv86FHMLEc9/zJ7eF1RBg=="
 }
