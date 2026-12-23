@@ -1,50 +1,50 @@
 {
   "kind": "update",
   "product": "ALIEF_SCANTPRO",
-  "version": "1.12.1",
+  "version": "1.12.2",
   "date": "2026-12-23",
-  "file": "ALIEF_SCANTPRO_Setup_1.12.1.exe",
-  "size": 103183923,
-  "sha256": "87fc6c2ec4e4c5ac91e98e601f4cd3dc2c332f1843177fc34e9c99f8db012bd3",
+  "file": "ALIEF_SCANTPRO_Setup_1.12.2.exe",
+  "size": 103202835,
+  "sha256": "c261098c109174452d998b11f593f685eb836c477d96d7fd650e62703f513f65",
   "notes": [
-    "Fixed: automatic update - the download did not start in versions 1.10.0 to 1.12.0 (install 1.12.1 once by hand)",
-    "New: update panel in the top bar with progress; updates are downloaded and installed automatically",
-    "New: the open project is opened again after the update"
+    "New: navigation panel with an icon for every page, capital letters and the modern font Poppins",
+    "Includes 1.12.1: automatic update repaired, update panel in the top bar",
+    "Licence, projects and profile catalogue are kept"
   ],
   "min_version": "",
   "url": "",
   "issuer": "PT. Alief Energy Utama",
   "parts": [
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.12.1.exe.part00",
+      "file": "ALIEF_SCANTPRO_Setup_1.12.2.exe.part00",
       "size": 20971520,
-      "sha256": "006f207ac9ba919ff3043c7b101cc71fbf65fc895b3356de5a96ddb830d9d9df",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.1.exe.part00"
+      "sha256": "da7bba13601f65e6ef86f945d12afc505ca460c7dd370b99e151ff626bc5df54",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.2.exe.part00"
     },
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.12.1.exe.part01",
+      "file": "ALIEF_SCANTPRO_Setup_1.12.2.exe.part01",
       "size": 20971520,
-      "sha256": "13e28bee05872d07697f38d054d1c45128412aa20be76015233038d84ac9351b",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.1.exe.part01"
+      "sha256": "6f5b2a9b83a85042a0c0f9d4c81c8e729ac083e2e2d25fb80ecdc31ad445c87b",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.2.exe.part01"
     },
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.12.1.exe.part02",
+      "file": "ALIEF_SCANTPRO_Setup_1.12.2.exe.part02",
       "size": 20971520,
-      "sha256": "b370bb0d0a7b4cf98d2b6a8c9a224c9b70dcd54cd160d3b963647c09280da793",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.1.exe.part02"
+      "sha256": "e4575d129a7fbd4dedfe3096678152757ea4bf8c50394c36e9a7d292323b90cc",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.2.exe.part02"
     },
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.12.1.exe.part03",
+      "file": "ALIEF_SCANTPRO_Setup_1.12.2.exe.part03",
       "size": 20971520,
-      "sha256": "a4873ec32689f4a2c509c2bbd7b7fdef83f44c6bfd743d3bda1e6672f83421d3",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.1.exe.part03"
+      "sha256": "c9a198e1da5d9d33ca20757dd3b265b43a5ef3f2e0be940f8a6d4fb27e8bd26c",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.2.exe.part03"
     },
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.12.1.exe.part04",
-      "size": 19297843,
-      "sha256": "c9cc6c739b62e1826b42200afd853ab2f9c8cab054462d36ca6bb3df7644bad9",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.1.exe.part04"
+      "file": "ALIEF_SCANTPRO_Setup_1.12.2.exe.part04",
+      "size": 19316755,
+      "sha256": "7845b53b1af6096feb576c83f9f3e5f48fbae93230daf2371fbba42713aa0033",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.12.2.exe.part04"
     }
   ],
-  "signature": "OEO4EkGZOACtcAxKNGllJ0KwzQ93OZ43LpoM9eLmmyW/JaZx7R8GVAWsO6e7I1mAqBt29xERvnEgK7NCXTcCCA=="
+  "signature": "fpnC57cpHiCPYrx39QySy9NTJRIRmiL0PNL1xGDU1r/nhVuwafBrrxUAWH7kHMLXFZv/eXKwdxlDxaepY8VuCw=="
 }
