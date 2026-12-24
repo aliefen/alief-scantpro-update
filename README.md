@@ -9,4 +9,4 @@ Berkas update otomatis **ALIEF SCANTLING PRO** (PT. Alief Energy Utama).
 
 Program yang sudah terpasang (versi 1.10.0 ke atas) memeriksa berkas ini saat dibuka. Installer hanya dipasang bila tanda tangan, ukuran dan SHA-256 cocok. Lisensi, proyek dan katalog profil pengguna tetap setelah update.
 
-Versi terbaru: **1.12.2** (2026-12-23)
+Versi terbaru: **1.13.0** (2026-12-24)
