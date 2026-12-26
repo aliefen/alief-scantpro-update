@@ -1,35 +1,54 @@
 {
   "kind": "update",
   "product": "ALIEF_SCANTPRO",
-  "version": "1.14.0",
-  "date": "2026-12-24",
-  "file": "ALIEF_SCANTPRO_Setup_1.14.0.exe",
-  "size": 105217170,
-  "sha256": "cb025d7b744e3bc3747b1059c574a24aeef5fcad5bf454422a33e2547055d596",
+  "version": "1.15.0",
+  "date": "2026-12-26",
+  "file": "ALIEF_SCANTPRO_Setup_1.15.0.exe",
+  "size": 110389063,
+  "sha256": "8efd0934fdfb0e8b0fe87e3929739d847c3081523fd0349b8a276604724249b4",
   "notes": [
-    "ALIEF SCANTLING PRO 1.14.0 - CATATAN RILIS",
-    "PT. Alief Energy Utama - 24 Desember 2026",
+    "ALIEF SCANTLING PRO 1.15.0 - CATATAN RILIS",
+    "PT. Alief Energy Utama - 26 Desember 2026",
     "==========================================",
     "BARU",
-    "- Ship & rules: upload General Arrangement dan Midship section (DXF / PDF) satu kali untuk semua perhitungan:",
-    "Scantling, Midship section, Double bottom, Transverse strength, Tank, Drawing check, Deck load dan Fatigue.",
-    "- Panel gambar tambahan (opsional): web frame, sekat melintang, profile & deck, double bottom, tank plan,",
-    "detail bracket dan stanchion.",
-    "- Tanpa gambar: tabel scantling diisi manual, lalu dipakai oleh semua modul.",
-    "- Check all modules: daftar bagian yang harus diperbaiki beserta ukuran penggantinya, termasuk stanchion dan bracket.",
-    "- Perhitungan bracket menurut BKI, RINA, CCS dan ABS.",
-    "- Apply corrections, gambar midship bertanda merah (DXF / PDF), dan laporan SHIP DRAWING REVIEW (Word + PDF).",
-    "- Contoh gambar: tongkang 250 ft (DXF + PDF) dan kapal kargo 88 m dengan double bottom (DXF + PDF).",
+    "- Classification: daftar badan klasifikasi seluruh dunia (IACS dan kelas nasional). Nama lain dapat diketik sendiri.",
+    "- Satu pilihan rule (BKI, RINA, CCS atau ABS) untuk Scantling, Midship section, Double bottom, Transverse strength,",
+    "Tank, Superstructure, Drawing check, Deck load, Fatigue dan Container cell guide.",
+    "- Superstructure & Deckhouse: dinding, geladak, balok, penumpu dan pilar tiap tingkat untuk BKI, RINA, CCS dan ABS.",
+    "Data diambil dari General Arrangement atau dari gambar struktur superstructure (PDF / DXF). Ada Optimise,",
+    "perbandingan empat rule, dan laporan Word + PDF.",
+    "- Wing tank (double hull): pilihan baru pada Side transverse di Transverse strength, dan inner side dibaca otomatis dari",
+    "midship section, juga bila garisnya terputus di stringer. Data masuk ke Transverse, Midship, Scantling dan Tank.",
+    "- Double bottom memakai floor plate dan wing tank memakai wing plate, tanpa bottom transverse / web frame. Di Transverse",
+    "strength > Sections ada pilihan single bottom / double bottom, single side / wing tank, dan sekat memanjang dengan web",
+    "atau pelat saja.",
+    "- Pembacaan gambar galangan: ukuran yang ditulis pada garis dimensi, profil AB.125x75x9, 350+100x8 FLG dan H-beam 31.5 KG/M,",
+    "ukuran utama dalam feet, dan potongan setengah yang digambar melewati centre line.",
+    "- Klik 2x pada baris tabel hasil (misalnya FAIL) membuka halaman dan kolom isian bagian yang harus diganti.",
+    "- Contoh gambar kapal double hull 72 m (DXF + PDF).",
+    "- Gambar yang di-upload tampil di setiap laporan sebagai dasar perhitungan.",
+    "- Container cell guide dengan rule ABS.",
+    "- Laporan dengan font Plus Jakarta Sans dan Manrope serta warna yang lebih cerah. Empat pilihan warna di halaman Reports.",
+    "- Contoh gambar superstructure kapal kargo 88 m (DXF + PDF).",
     "PERUBAHAN",
-    "- Tombol upload di halaman lain hilang bila gambar sudah di-upload di Ship & rules.",
-    "- Pembacaan PDF lebih teliti: garis utuh yang sebelumnya terbaca putus-putus, garis penunjuk label, dan skala gambar.",
-    "- Katalog pipa pilar ditambah 406.4x16, 457.2x16, 508x16 dan 508x20.",
+    "- Girder, sekat dan inner bottom kini dihitung sebagai tumpuan pelat dan pembujur; medan pelat di sebelahnya tidak lagi",
+    "terbaca dua kali jarak pembujur.",
+    "- Satu lembar dengan beberapa potongan: potongan melintang dipilih, bukan gambar sekat atau detail.",
+    "- Gambar GA yang besar dibaca lebih cepat. Busur dan teks hasil mirror di CAD kini terbaca di posisi yang benar.",
+    "- Tangki double bottom dengan rangka memanjang: bentang pembujur sisi kini sama dengan jarak floor (sebelumnya sepanjang tangki).",
+    "- Hasil baca gambar di Ship & rules juga mengisi Superstructure dan palka Container cell guide.",
+    "- Setiap halaman perhitungan menampilkan rule dan asal datanya.",
+    "- Superstructure ikut dalam Check all modules, Apply corrections dan Ship Drawing Review.",
     "BATASAN",
-    "- PDF hasil scan tidak dapat dibaca. Bila teks PDF berupa garis (font SHX), hanya geometri yang terbaca:",
-    "isi L, B, H dan T sendiri, atau pakai DXF.",
-    "- Nilai 'measured', 'assumed' dan 'not shown' harus dicocokkan dengan gambar.",
-    "- Ukuran tangki ceruk dan struktur di luar tengah kapal tidak terlihat di midship section.",
-    "- Rule tidak memberi rumus bracket kepala dan kaki stanchion; diperiksa tebal minimum dan tepi bebasnya.",
+    "- Rule yang terekam tetap empat. Untuk kelas lain, laporan menyebut bahwa pemakaian rule harus dikonfirmasi kelas tersebut.",
+    "- Fatigue untuk CCS dan ABS memakai BKI Sec 20.",
+    "- Lebar superstructure sering tidak terbaca dari GA; program memakai 0,8 B dan memberi catatan. Periksa nilainya.",
+    "- Superstructure: racking, getaran, aluminium dan perkuatan bukaan belum dihitung.",
+    "- Inner side yang tidak bergaris diambil dari ujung stringer (ditandai 'assumed'); periksa letak dan tebalnya.",
+    "- Pelat keel / sheer yang tidak ditulis terpisah dianggap sama dengan pelat alas / sisi. Watertight floor tanpa ukuran",
+    "dianggap sama dengan plate floor. Keduanya diberi catatan; periksa nilainya.",
+    "- Bracket tanpa tulisan ukuran: tebal 10 mm dianggap dan face plate tidak terbaca; periksa di tab Stanchions & brackets.",
+    "- PDF hasil scan tidak dapat dibaca.",
     "PEMASANGAN",
     "Pengguna 1.12.1 ke atas menerima versi ini lewat update otomatis. Lisensi, project dan katalog tetap berlaku."
   ],
@@ -38,41 +57,41 @@
   "issuer": "PT. Alief Energy Utama",
   "parts": [
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.14.0.exe.part00",
+      "file": "ALIEF_SCANTPRO_Setup_1.15.0.exe.part00",
       "size": 20971520,
-      "sha256": "7b233cc13be2bdd09e152f5b35ba6735abd67eed9b4fd910b3f904c958e98d84",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.14.0.exe.part00"
+      "sha256": "aa4c8c8d64c21cde6c5d83b1c3c2a5893763e18b69484bf76789a27eea743034",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.15.0.exe.part00"
     },
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.14.0.exe.part01",
+      "file": "ALIEF_SCANTPRO_Setup_1.15.0.exe.part01",
       "size": 20971520,
-      "sha256": "c3d1afcbfcc49a212dc0b4e793951c06cc51035f5cc4ca0a1a8f2c30f2490393",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.14.0.exe.part01"
+      "sha256": "f4b7e449f2cd1d5b81fdc04210be79511d40712f85d4ee84e3a1ac2c9f9075a8",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.15.0.exe.part01"
     },
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.14.0.exe.part02",
+      "file": "ALIEF_SCANTPRO_Setup_1.15.0.exe.part02",
       "size": 20971520,
-      "sha256": "64ef9c41c3b299c0c9ffd84f71c5f20169a6a152eedec1d636ada09ec8a26f33",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.14.0.exe.part02"
+      "sha256": "7a327b71d7b30ba73c8cdecb848f78861047ea72664f782cbbd63f5eeab3d2ea",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.15.0.exe.part02"
     },
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.14.0.exe.part03",
+      "file": "ALIEF_SCANTPRO_Setup_1.15.0.exe.part03",
       "size": 20971520,
-      "sha256": "afe518124ee277584142678ae6e0da8c77e4b7ddab65c01c7e5e33cf1ab1dc71",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.14.0.exe.part03"
+      "sha256": "7e96804a81ed4ec115dd3b723dcf10b8bc8c6fa08bc9caef9ed4ea06ed9d35e3",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.15.0.exe.part03"
     },
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.14.0.exe.part04",
+      "file": "ALIEF_SCANTPRO_Setup_1.15.0.exe.part04",
       "size": 20971520,
-      "sha256": "6c571e9b74237debb0174b9fab98cc4deb53054408ecbc81944e27a60795a317",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.14.0.exe.part04"
+      "sha256": "fb56721d29c8ce11c05eddcfb3511760f733057b10aaeba0a7e7e6b144034b7a",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.15.0.exe.part04"
     },
     {
-      "file": "ALIEF_SCANTPRO_Setup_1.14.0.exe.part05",
-      "size": 359570,
-      "sha256": "7b5c4df0857b20f9564017bb412ddc24cc300a385584b418c2722e6522a66448",
-      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.14.0.exe.part05"
+      "file": "ALIEF_SCANTPRO_Setup_1.15.0.exe.part05",
+      "size": 5531463,
+      "sha256": "0f9ad25132ec9606b9482d8536eed3bd888eed485c76d4d1b41b9162c2a688e7",
+      "url": "https://raw.githubusercontent.com/aliefen/alief-scantpro-update/main/ALIEF_SCANTPRO_Setup_1.15.0.exe.part05"
     }
   ],
-  "signature": "kSHVIqZHco3d1RXgLesRtWQGzMcn9fyk1rNqb0AgylJohdKsGMgo+emp3lIFyGbwh6qWQBrNI6sfZFvR1WsjBQ=="
+  "signature": "3OJ731UvFwkAiXk25GFCnfDQv5TRjAPcFOhepym8F3DpnbR6USL+qtCEfiqmz0KteVPcprdPKEEyLLB5Qj37Ag=="
 }
